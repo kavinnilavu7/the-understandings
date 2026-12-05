@@ -56,18 +56,6 @@ Missing sentence-ending punctuation
 
 All major test cases passed successfully.
 
-Installation
-Shell
-git clone https://github.com/yourusername/the-understandings.git
-cd the-understandings
-
-Optional:
-
-Shell
-pip install language-tool-python
-Run
-Shell
-python the_understandings.py
 Technologies Used
 Python 3
 Regular Expressions (re)
